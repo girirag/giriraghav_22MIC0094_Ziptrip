@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Learn React multi-page navigation",
+    "description": "Use separate HTML pages and query parameters.",
+    "completed": false,
+    "createdAt": "2026-06-29T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Build Express CRUD endpoints",
+    "description": "Implement GET, POST, PUT, and DELETE routes.",
+    "completed": false,
+    "createdAt": "2026-06-29T00:00:00.000Z"
+  }
+]

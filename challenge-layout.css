@@ -1,0 +1,61 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+body {
+  margin: 16px;
+  background: #f6f7fb;
+}
+
+h1,
+h2 {
+  margin: 0 0 12px;
+}
+
+section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.box {
+  padding: 16px;
+  background: #4b79f6;
+  color: white;
+  border-radius: 6px;
+  text-align: center;
+  min-height: 80px;
+}
+
+.container-flex {
+  display: flex;
+  gap: 12px;
+}
+
+.container-flex .left.fixed,
+.container-flex .right.fixed {
+  flex: 0 0 100px;
+}
+
+.container-flex .middle.expanding {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/*
+  Alternative CSS using CSS Grid.
+  The left and right boxes stay fixed at 100px,
+  and the middle box expands to fill remaining space.
+*/
+.container-grid {
+  display: grid;
+  grid-template-columns: 100px 1fr 100px;
+  gap: 12px;
+}
+
+.container-grid .box {
+  min-height: 80px;
+}
